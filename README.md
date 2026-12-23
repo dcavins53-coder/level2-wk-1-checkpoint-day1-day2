@@ -2,40 +2,24 @@
 
 # Week 1 Checkpoint
 
+## Live Site
+- GitHub Pages: https://dcavins53-coder.github.io/level2-wk-1-checkpoint-day1-day2/
+
 ## My setup
 
-- Operating system:
+- Operating system: Windows
 - Editor: VS Code
-- Git version: (paste output of: git --version)
-- Git name: (paste output of: git config user.name)
-- Git email: (paste output of: git config user.email)
+- Git version: [paste output of: git --version]
+- Git name: [paste output of: git config user.name]
+- Git email: [paste output of: git config user.email]
 
 ## ACP log
 
-| #   | What I changed                        | Commit message   | Branch |
-| --- | ------------------------------------- | ---------------- | ------ |
-| 1   | Made the repo on GitHub with a README | Initial commit   | main   |
-| 2   | Created my first page                 | Add first page   | main   |
-| 3   | Updated home page                     | Update home page | main   |
-| 4   | ba9bbc2 add my goals section
-| 5   | e52d076 add list of things i like
-| 6   | 5644540 added about me
-| 7   | 8bca428 level 2
-| 8   | 12580cf Initial commit
-
-
- 
-
-Run git log --oneline to see all commits. Add a new row to the table for every commit you make (aim for at least 5 by Friday), then push:
-
-git add README.md
-git commit -m "Update README log"
-git push
-End-of-Day Checklist
-[ ] pwd ends in week-1-checkpoint
-
-[ ] git status says working tree clean
-
-[ ] index.html and README.md are up to date on GitHub
-
-Common Error: If git status says not a git repository, you are in the wrong directory. Run cd week-1-checkpoint.
+| # | What I changed | Commit message | Branch |
+| --- | --- | --- | --- |
+| 1 | Made the repo on GitHub with a README | Initial commit | main |
+| 2 | Added level 2 checkpoint setup | level 2 | main |
+| 3 | Added About Me section | added about me | main |
+| 4 | Added list of things I like | add list of things i like | main |
+| 5 | Added My Goals section | add my goals section | main |
+| 6 | Updated README with setup info, ACP log, and GitHub Pages link | Update README log | main |
